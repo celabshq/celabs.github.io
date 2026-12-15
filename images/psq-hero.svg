@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="PSQ combines ML-KEM and X25519 and regularly feeds a fresh pre-shared key into a standard WireGuard tunnel">
+  <defs>
+    <marker id="a" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 Z" fill="#0E2436"/></marker>
+    <marker id="aa" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 Z" fill="#D2912F"/></marker>
+  </defs>
+  <rect x="90" y="60" width="300" height="76" rx="2" fill="none" stroke="#0E2436" stroke-width="2.5"/>
+  <text x="240" y="107" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="24" font-weight="400" fill="#0E2436" text-anchor="middle">ML-KEM + X25519</text>
+  <text x="240" y="42" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="20" font-weight="400" fill="#51677A" text-anchor="middle">PSQ</text>
+  <line x1="390" y1="98" x2="1110" y2="98" stroke="#51677A" stroke-width="2" stroke-dasharray="5 6" marker-end="url(#a)"/>
+  <rect x="90" y="250" width="1020" height="80" rx="2" fill="none" stroke="#0E2436" stroke-width="3"/>
+  <text x="240" y="298" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="24" font-weight="400" fill="#0E2436" text-anchor="middle">WireGuard</text>
+  <circle cx="520" cy="98" r="8" fill="#0E2436"/>
+  <line x1="520" y1="110" x2="520" y2="262" stroke="#D2912F" stroke-width="3" marker-end="url(#aa)"/>
+  <text x="536" y="190" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="22" font-weight="400" fill="#9E631A" text-anchor="start">PSK</text>
+  <rect x="490" y="270" width="60" height="40" rx="2" fill="none" stroke="#D2912F" stroke-width="3"/>
+  <circle cx="740" cy="98" r="8" fill="#0E2436"/>
+  <line x1="740" y1="110" x2="740" y2="262" stroke="#D2912F" stroke-width="3" marker-end="url(#aa)"/>
+  <text x="756" y="190" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="22" font-weight="400" fill="#9E631A" text-anchor="start">PSK</text>
+  <rect x="710" y="270" width="60" height="40" rx="2" fill="none" stroke="#D2912F" stroke-width="3"/>
+  <circle cx="960" cy="98" r="8" fill="#0E2436"/>
+  <line x1="960" y1="110" x2="960" y2="262" stroke="#D2912F" stroke-width="3" marker-end="url(#aa)"/>
+  <text x="976" y="190" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="22" font-weight="400" fill="#9E631A" text-anchor="start">PSK</text>
+  <rect x="930" y="270" width="60" height="40" rx="2" fill="none" stroke="#D2912F" stroke-width="3"/>
+</svg>
