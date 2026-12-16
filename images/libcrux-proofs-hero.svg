@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Theorems relate the code to the specification, and people review all three; the proofs of the theorems change with every code change and are checked by Lean">
+  <defs>
+    <marker id="a" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 Z" fill="#0E2436"/></marker>
+    <marker id="aa" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 Z" fill="#D2912F"/></marker>
+  </defs>
+  <text x="600" y="38" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="20" font-weight="400" fill="#9E631A" text-anchor="middle">Human Reviewed</text>
+  <path d="M90,66 V56 H1110 V66" fill="none" stroke="#D2912F" stroke-width="2"/>
+  <rect x="90" y="90" width="220" height="84" rx="2" fill="none" stroke="#D2912F" stroke-width="3"/>
+  <text x="200" y="140" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="24" font-weight="400" fill="#0E2436" text-anchor="middle">Code</text>
+  <path d="M450,132 L498,90 H702 L750,132 L702,174 H498 Z" fill="none" stroke="#D2912F" stroke-width="3" stroke-linejoin="round"/>
+  <text x="600" y="140" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="24" font-weight="400" fill="#0E2436" text-anchor="middle">Theorems</text>
+  <rect x="890" y="90" width="220" height="84" rx="2" fill="none" stroke="#D2912F" stroke-width="3"/>
+  <text x="1000" y="140" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="24" font-weight="400" fill="#0E2436" text-anchor="middle">Spec</text>
+  <line x1="436" y1="127" x2="331" y2="127" stroke="#D2912F" stroke-width="2.5" />
+  <line x1="436" y1="137" x2="331" y2="137" stroke="#D2912F" stroke-width="2.5" />
+  <path d="M342,116 L324,132 L342,148" fill="none" stroke="#D2912F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="764" y1="127" x2="869" y2="127" stroke="#D2912F" stroke-width="2.5" />
+  <line x1="764" y1="137" x2="869" y2="137" stroke="#D2912F" stroke-width="2.5" />
+  <path d="M858,116 L876,132 L858,148" fill="none" stroke="#D2912F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="600" y1="174" x2="600" y2="268" stroke="#0E2436" stroke-width="2.5" marker-end="url(#a)"/>
+  <rect x="490" y="276" width="220" height="84" rx="2" fill="none" stroke="#0E2436" stroke-width="3"/>
+  <text x="600" y="326" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="24" font-weight="400" fill="#0E2436" text-anchor="middle">Proofs</text>
+  <text x="734" y="325" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="20" font-weight="400" fill="#51677A" text-anchor="start">Checked by Lean</text>
+  <path d="M200,174 V318 H482" fill="none" stroke="#51677A" stroke-width="2" stroke-dasharray="5 6" marker-end="url(#a)"/>
+  <text x="341" y="302" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="20" font-weight="400" fill="#51677A" text-anchor="middle">Every change</text>
+</svg>
